@@ -70,14 +70,6 @@ If `sig.bin` missing / tampered / expired OR `c.json` invalid / expired
 Toy chest rule: If Guardian isn't there to say it's okay, you don't open the chest. "I'm not doing anything because I can't be sure it's safe." That's fail-closed.
 
 
-### Verification 2 - Technical Advisor - [Under NDA Until Seed]
-
-- Technical Advisor on board for Sovereign Home architecture
-- Credentials: Pwnie Award Winner, BlackHat USA Best Research
-- Author / Lead: OWASP Mobile Security Testing Guide (MASTG) & Mobile App Security Verification Standard (MASVS) - The standard Google, Apple, and all major appsec teams use to test if they're safe.
-- 10+ years zero-day research: Microsoft, Adobe, IBM, Cisco
-- Name held under NDA until funding round closes to protect advisory relationship. Available for investor verification under NDA.
-
 ### Verification 1 - Global AI Security Standards
 
 - Fail-closed proof (screen recording: tamper -> do nothing) delivered to team defining global AI security testing standards - methodology US/EU regulators reference.
