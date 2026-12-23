@@ -32,7 +32,7 @@ No closed-source derivative is allowed without a commercial license from Kyle Ha
 
 Commercial license fees fund the Hanson Lattice charitable work that donates nodes to schools.
 
-To request a commercial license, contact Kyle Hanson at [put your email here].
+To request a commercial license, contact Kyle Hanson at kylekhanson@gmail.com.
 
 ---
 No other license applies. GPLv3, Commons Clause, and prior conflicting license language are superseded by this dual-license as of Dec 22, 2026.
