@@ -1,7 +1,41 @@
-AGPL-3.0 + Commons Clause + Hardware Attribution Clause:
-- Anyone can use Zero Drift Node Zero for education / homes / non-commercial
-- If you use it in a commercial product / cloud service / vehicle / robot, you MUST open source your full stack that touches it and credit Hanson Lattice Society + Sovereign Super Intelligence
-- No closed-source derivative without a commercial license from Sovereign Super Intelligence
+## Legal Status & Licensing
+
+Copyright (c) 2026 Kyle Hanson. All rights reserved.
+
+Owner: Kyle Hanson, Delta, BC, Canada
+Contact for commercial licensing: kylekhanson@gmail.com
+
+This project is dual-licensed. You must choose ONE:
+
+### Option 1 - Community License: AGPL-3.0
+
+Free for education, homes, non-commercial, and open-source projects.
+
+If you use this code under AGPL-3.0, you must:
+- Keep this copyright notice
+- Credit Kyle Hanson and Hanson Lattice
+- Open-source your full stack that touches this code under AGPL-3.0
+- Share your modifications under the same terms
+
+This is the default license if you do not have a commercial license.
+
+### Option 2 - Commercial License: Closed-Source Use
+
+Closed-source commercial use requires a separate written commercial license from Kyle Hanson.
+
+This includes, but is not limited to:
+- Smart homes / automation products
+- Commercial products, cloud services, vehicles, robots
+- Any product you sell where you do NOT open-source your full stack
+
+No closed-source derivative is allowed without a commercial license from Kyle Hanson.
+
+Commercial license fees fund the Hanson Lattice charitable work that donates nodes to schools.
+
+To request a commercial license, contact Kyle Hanson at [put your email here].
+
+---
+No other license applies. GPLv3, Commons Clause, and prior conflicting license language are superseded by this dual-license as of Dec 22, 2026.
 # Hanson Lattice Model - Zero Drift Node Zero / Sovereign Home - Node One
 ### Sovereign Data Infrastructure & Fail-Closed AI for Buildings 🧱
 
