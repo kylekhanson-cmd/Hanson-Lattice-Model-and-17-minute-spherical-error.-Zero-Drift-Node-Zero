@@ -74,7 +74,6 @@ Toy chest rule: If Guardian isn't there to say it's okay, you don't open the che
 
 - Fail-closed proof (screen recording: tamper -> do nothing) delivered to team defining global AI security testing standards - methodology US/EU regulators reference.
 - Result: VERIFIED OK - Tamper-evident and fail-safe working to spec.
-- Contact held under NDA.
 
 ### ROADMAP - COMMERCIAL / MULTI-RESIDENTIAL DEVELOPMENT
 
